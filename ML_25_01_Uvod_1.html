@@ -32,10 +32,10 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=a3416100" />
     <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css?v=6644e6bb" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="_static/proof.css?v=b4b7a797" />
-    <link rel="stylesheet" type="text/css" href="_static/exercise.css?v=982b99e0" />
+    <link rel="stylesheet" type="text/css" href="_static/proof.css" />
+    <link rel="stylesheet" type="text/css" href="_static/exercise.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="_static/captions.css?v=af2bca21" />
     <link rel="stylesheet" type="text/css" href="_static/korice.css?v=c2bbcade" />
@@ -226,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="OI_25_17_NumPy.html">Uvod u NumPy</a></li>
 <li class="toctree-l1"><a class="reference internal" href="OI_25_18_Matplotlib.html">Vizuelizacija podataka sa Matplotlib-om</a></li>
 <li class="toctree-l1"><a class="reference internal" href="OI_25_19_Simulacije.html">Monte Karlo simulacije</a></li>
-<li class="toctree-l1"><a class="reference internal" href="OI_25_20_Pandas.html">Uvod u analizu podataka - 🐼 Pandas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="OI_25_20_Pandas.html">Uvod u pandas</a></li>
 <li class="toctree-l1"><a class="reference internal" href="OI_25_21_SciPy.html">Optimizacija u Pajtonu - 🧪 modul SciPy</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Mašinsko učenje</span></p>
@@ -599,7 +599,7 @@ U poslednjim godinama veštačka inteligencija dobija sve veću popularnost i di
 <figure class="align-center" id="id1">
 <a class="reference internal image-reference" href="_images/experience.PNG"><img alt="_images/experience.PNG" src="_images/experience.PNG" style="width: 400px;" /></a>
 <figcaption>
-<p><span class="caption-number">Slika 19. </span><span class="caption-text">Mašinsko učenje iskustvo (Izvor: <a class="reference external" href="https://dwbimaster.com/what-is-machine-learning/">https://dwbimaster.com/what-is-machine-learning/</a> , Datum pristupa: 07.01.2026.godine)</span></p>
+<p><span class="caption-number">Slika 18. </span><span class="caption-text">Mašinsko učenje iskustvo (Izvor: <a class="reference external" href="https://dwbimaster.com/what-is-machine-learning/">https://dwbimaster.com/what-is-machine-learning/</a> , Datum pristupa: 07.01.2026.godine)</span></p>
 </figcaption>
 </figure>
 <p>Tom Mišel (engl. Tom M. Mitchell) u svojoj knjizi („Machine Learning”, 1997) dao je jednu od najpoznatijih definicija pojma mašinskog učenja, koja glasi: „Kažemo da računski program uči iz iskustva E u odnosu na skup zadataka T i meru performansi P ako se njegovo izvođenje zadataka iz T, merеnо pomoću P, poboljšava sa iskustvom E.” (engl. „A computer program is said to learn from experience E with respect to some class of tasks T and performance measure P, if its performance at tasks in T, as measured by P, improves with experience E.”), gde je:</p>
@@ -640,7 +640,7 @@ Drugi primer bi mogao da bude sledeći: zadatak (T) podrazumeva igranje šaha, g
 <figure class="align-center" id="id2">
 <a class="reference internal image-reference" href="_images/AiDiffML.PNG"><img alt="_images/AiDiffML.PNG" src="_images/AiDiffML.PNG" style="width: 500px;" /></a>
 <figcaption>
-<p><span class="caption-number">Slika 20. </span><span class="caption-text">Mašinsko učenje i iskustvo(Izvor: <a class="reference external" href="https://rachana3073.medium.com/deep-learning-48a77b25615a">https://rachana3073.medium.com/deep-learning-48a77b25615a</a>)</span></p>
+<p><span class="caption-number">Slika 19. </span><span class="caption-text">Mašinsko učenje i iskustvo(Izvor: <a class="reference external" href="https://rachana3073.medium.com/deep-learning-48a77b25615a">https://rachana3073.medium.com/deep-learning-48a77b25615a</a>)</span></p>
 </figcaption>
 </figure>
 <p>Veštačka inteligencija je značajno promenila industrije, donoseći napredak u tehnologiji, nauci i svakodnevnom životu. Na osnovu svojih sposobnosti i funkcionalnosti, može se svrstati u tri osnovne kategorije: <strong>uska ili slaba veštačka inteligencija</strong> (engl. <em>Artificial Narrow Intelligence, ANI</em>), <strong>opšta ili jaka veštačka inteligencija</strong> (engl. <em>Artificial General Intelligence, AGI</em>) i <strong>superinteligentna veštačka inteligencija</strong> (engl. <em>Artificial Superintelligence, ASI</em>).</p>
@@ -1340,7 +1340,7 @@ y_test shape: (38,)
 <figure class="align-center" id="id3">
 <a class="reference internal image-reference" href="_images/CrossValidation.PNG"><img alt="_images/CrossValidation.PNG" src="_images/CrossValidation.PNG" style="width: 600px;" /></a>
 <figcaption>
-<p><span class="caption-number">Slika 21. </span><span class="caption-text">Unakrsna validacija (preuzeta sa sajta dostupnog <a class="reference external" href="https://python.plainenglish.io/cross-validation-in-machine-learning-enhancing-model-performance-with-confidence-39402f6ca60f">ovde</a>
+<p><span class="caption-number">Slika 20. </span><span class="caption-text">Unakrsna validacija (preuzeta sa sajta dostupnog <a class="reference external" href="https://python.plainenglish.io/cross-validation-in-machine-learning-enhancing-model-performance-with-confidence-39402f6ca60f">ovde</a>
 )</span></p>
 </figcaption>
 </figure>

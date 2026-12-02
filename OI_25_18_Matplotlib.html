@@ -32,10 +32,10 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=a3416100" />
     <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css?v=6644e6bb" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="_static/proof.css?v=b4b7a797" />
-    <link rel="stylesheet" type="text/css" href="_static/exercise.css?v=982b99e0" />
+    <link rel="stylesheet" type="text/css" href="_static/proof.css" />
+    <link rel="stylesheet" type="text/css" href="_static/exercise.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="_static/captions.css?v=af2bca21" />
     <link rel="stylesheet" type="text/css" href="_static/korice.css?v=c2bbcade" />
@@ -226,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="OI_25_17_NumPy.html">Uvod u NumPy</a></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Vizuelizacija podataka sa Matplotlib-om</a></li>
 <li class="toctree-l1"><a class="reference internal" href="OI_25_19_Simulacije.html">Monte Karlo simulacije</a></li>
-<li class="toctree-l1"><a class="reference internal" href="OI_25_20_Pandas.html">Uvod u analizu podataka - 🐼 Pandas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="OI_25_20_Pandas.html">Uvod u pandas</a></li>
 <li class="toctree-l1"><a class="reference internal" href="OI_25_21_SciPy.html">Optimizacija u Pajtonu - 🧪 modul SciPy</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Mašinsko učenje</span></p>
@@ -498,91 +498,6 @@ document.write(`
                 <article class="bd-article">
                   
   <div class="cell tag_remove-input docutils container">
-<div class="cell_output docutils container">
-<div class="output text_html">
-<style>
-a[href^="http://"],
-a[href^="https://"] {
-    color: blue !important;
-}
-
-/* stil za sve tabele */
-table {
-    margin-left: auto !important;
-    margin-right: auto !important;
-    width: auto !important;
-    max-width: none !important;
-    table-layout: auto !important;
-    border-collapse: collapse !important;
-    font-family: "Segoe UI", "Calibri", sans-serif !important;
-    font-size: 12px !important;
-}
-
-th, td {
-    padding: 8px 20px !important;
-}
-
-/* markdown tabela – zadrži staro ponašanje */
-table:not(.dataframe) tr:first-child th {
-    border-bottom: 2px solid #222 !important;
-}
-
-/* dataframe – samo pravo zaglavlje */
-table.dataframe thead tr:first-child th {
-    border-bottom: 2px solid #222 !important;
-}
-
-/* index kolona dataframe da ne bude bold */
-table.dataframe tbody th {
-    font-weight: normal !important;
-}
-
-/* linija ispod poslednjeg reda */
-tbody tr:last-child td,
-tbody tr:last-child th {
-    border-bottom: 1px solid #aaa !important;
-}
-
-/* caption */
-caption,
-.table-caption,
-p.caption,
-div.caption,
-figcaption {
-    text-align: center !important;
-    font-weight: bold !important;
-}
-</style>
-</div><script type="application/javascript">
-function promeniTableUTabela() {
-    const selectors = [
-        "caption",
-        ".table-caption",
-        "p.caption",
-        "div.caption",
-        "figcaption",
-        ".caption-number"
-    ];
-
-    document.querySelectorAll(selectors.join(",")).forEach(function(el) {
-        if (el.innerHTML.includes("Table")) {
-            el.innerHTML = el.innerHTML.replace(/\bTable\b/g, "Tabela");
-        }
-    });
-}
-
-promeniTableUTabela();
-
-/* ako se notebook kasnije rerenderuje */
-const observer = new MutationObserver(function() {
-    promeniTableUTabela();
-});
-
-observer.observe(document.body, {
-    childList: true,
-    subtree: true
-});
-</script></div>
 </div>
 <section class="tex2jax_ignore mathjax_ignore" id="vizuelizacija-podataka-sa-matplotlib-om">
 <h1>Vizuelizacija podataka sa Matplotlib-om</h1>
@@ -606,6 +521,55 @@ observer.observe(document.body, {
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">mpl</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">__version__</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">pip</span> <span class="n">index</span> <span class="n">versions</span> <span class="n">numpy</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">pip</span> install --upgrade pip
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">pip</span> install --upgrade numpy
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">mpl</span><span class="o">.</span><span class="n">__version__</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">pip</span> <span class="n">index</span> <span class="n">versions</span> <span class="n">matplotlib</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">pip</span> install --upgrade matplotlib
 </pre></div>
 </div>
 </div>
@@ -656,14 +620,27 @@ observer.observe(document.body, {
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">pip</span> install -U ipympl ipywidgets
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">matplotlib</span> inline    
+<span class="c1"># %matplotlib widget</span>
+<span class="c1"># %matplotlib qt</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">temperatura</span> <span class="o">=</span> <span class="p">[</span><span class="mf">36.6</span><span class="p">,</span> <span class="mi">37</span><span class="p">,</span> <span class="mf">37.7</span><span class="p">,</span><span class="mi">39</span><span class="p">,</span><span class="mf">40.1</span><span class="p">,</span><span class="mi">43</span><span class="p">,</span><span class="mf">43.4</span><span class="p">,</span><span class="mi">45</span><span class="p">,</span><span class="mf">45.6</span><span class="p">,</span><span class="mf">40.1</span><span class="p">,</span><span class="mi">44</span><span class="p">,</span><span class="mi">45</span><span class="p">,</span><span class="mf">46.8</span><span class="p">,</span><span class="mi">47</span><span class="p">,</span><span class="mf">47.8</span><span class="p">]</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">temperatura</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<img alt="_images/49fe0847ee9e48b2a8e34ceea5c9dec4fa7aca961ad9cef5899759dd40d7dcd5.png" src="_images/49fe0847ee9e48b2a8e34ceea5c9dec4fa7aca961ad9cef5899759dd40d7dcd5.png" />
 </div>
 </div>
 <p>Podsetimo se: magičnom komandom ? posle imena metoda možemo uvek da potražimo pomoć u vezi sintakse.</p>
@@ -677,7 +654,8 @@ observer.observe(document.body, {
 <p>Sad možemo malo da doteramo dijagram, tako da se vidi o čemu se radi.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="s1">&#39;Prvi dijagram&#39;</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">facecolor</span> <span class="o">=</span> <span class="s1">&#39;lightblue&#39;</span><span class="p">,</span> <span class="n">edgecolor</span><span class="o">=</span><span class="s1">&#39;lightgreen&#39;</span><span class="p">,</span> <span class="n">frameon</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">matplotlib</span> qt
+<span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="s1">&#39;Prvi dijagram&#39;</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">facecolor</span> <span class="o">=</span> <span class="s1">&#39;lightblue&#39;</span><span class="p">,</span> <span class="n">edgecolor</span><span class="o">=</span><span class="s1">&#39;lightgreen&#39;</span><span class="p">,</span> <span class="n">frameon</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
 <span class="n">temperatura</span> <span class="o">=</span> <span class="p">[</span><span class="mf">36.6</span><span class="p">,</span> <span class="mi">37</span><span class="p">,</span> <span class="mf">37.7</span><span class="p">,</span><span class="mi">39</span><span class="p">,</span><span class="mf">40.1</span><span class="p">,</span><span class="mi">43</span><span class="p">,</span><span class="mf">43.4</span><span class="p">,</span><span class="mi">45</span><span class="p">,</span><span class="mf">45.6</span><span class="p">,</span><span class="mf">40.1</span><span class="p">,</span><span class="mi">44</span><span class="p">,</span><span class="mi">45</span><span class="p">,</span><span class="mf">46.8</span><span class="p">,</span><span class="mi">47</span><span class="p">,</span><span class="mf">47.8</span><span class="p">]</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">temperatura</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;r&#39;</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">&#39;Temperatura&#39;</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
@@ -686,9 +664,6 @@ observer.observe(document.body, {
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<img alt="_images/424b3b45ca6d06888a713aa20ae22a8b8e2f40dec749f4f30c907008cb5b42bc.png" src="_images/424b3b45ca6d06888a713aa20ae22a8b8e2f40dec749f4f30c907008cb5b42bc.png" />
-</div>
 </div>
 <div class="tip admonition">
 <p class="admonition-title">Primer 2.</p>
@@ -696,7 +671,8 @@ observer.observe(document.body, {
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="o">-</span><span class="mi">2</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">100</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">matplotlib</span> inline
+<span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="o">-</span><span class="mi">2</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">100</span><span class="p">)</span>
 <span class="n">f</span><span class="o">=</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span><span class="o">/</span><span class="mi">2</span><span class="o">+</span><span class="mi">1</span>
 <span class="n">g</span><span class="o">=</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="o">+</span><span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">x</span><span class="p">))</span><span class="o">/</span><span class="mi">2</span>   <span class="c1"># Lančanica ili cosinus hiperbolikus</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">f</span><span class="p">)</span>
@@ -704,9 +680,6 @@ observer.observe(document.body, {
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<img alt="_images/47b96b90bce9270b304bee8f872e3419818b87ecb05116a481a4d0ce656477da.png" src="_images/47b96b90bce9270b304bee8f872e3419818b87ecb05116a481a4d0ce656477da.png" />
 </div>
 </div>
 <div class="cell docutils container">
@@ -724,9 +697,6 @@ observer.observe(document.body, {
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<img alt="_images/c63942460f02a4a948fdc6470cd56e4b90be06c64ccadb301ebf57ed205cf258.png" src="_images/c63942460f02a4a948fdc6470cd56e4b90be06c64ccadb301ebf57ed205cf258.png" />
 </div>
 </div>
 </section>
@@ -746,19 +716,11 @@ observer.observe(document.body, {
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<img alt="_images/9e9b978dcf41ae3727af0dc87c448512ea493d4f911be70fcd3ce4469915ff2e.png" src="_images/9e9b978dcf41ae3727af0dc87c448512ea493d4f911be70fcd3ce4469915ff2e.png" />
-</div>
 </div>
 <p>Kasnije ćemo pokazati kako se može promeniti bilo koji deo figure ili dodati neki element, kao što su na primer labela ose, naslov, legenda, tip grafika … Međutim, postoji i neki predefinisani stilovi koji automatski definišu stil. Evo liste tih stilova.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">plt</span><span class="o">.</span><span class="n">style</span><span class="o">.</span><span class="n">available</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[&#39;Solarize_Light2&#39;, &#39;_classic_test_patch&#39;, &#39;_mpl-gallery&#39;, &#39;_mpl-gallery-nogrid&#39;, &#39;bmh&#39;, &#39;classic&#39;, &#39;dark_background&#39;, &#39;fast&#39;, &#39;fivethirtyeight&#39;, &#39;ggplot&#39;, &#39;grayscale&#39;, &#39;petroff10&#39;, &#39;seaborn-v0_8&#39;, &#39;seaborn-v0_8-bright&#39;, &#39;seaborn-v0_8-colorblind&#39;, &#39;seaborn-v0_8-dark&#39;, &#39;seaborn-v0_8-dark-palette&#39;, &#39;seaborn-v0_8-darkgrid&#39;, &#39;seaborn-v0_8-deep&#39;, &#39;seaborn-v0_8-muted&#39;, &#39;seaborn-v0_8-notebook&#39;, &#39;seaborn-v0_8-paper&#39;, &#39;seaborn-v0_8-pastel&#39;, &#39;seaborn-v0_8-poster&#39;, &#39;seaborn-v0_8-talk&#39;, &#39;seaborn-v0_8-ticks&#39;, &#39;seaborn-v0_8-white&#39;, &#39;seaborn-v0_8-whitegrid&#39;, &#39;tableau-colorblind10&#39;]
 </pre></div>
 </div>
 </div>
@@ -774,9 +736,6 @@ observer.observe(document.body, {
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<img alt="_images/909fe66830e564cd808a8d8bec69380d47d04c8f3fd391c05efb07979e51585e.png" src="_images/909fe66830e564cd808a8d8bec69380d47d04c8f3fd391c05efb07979e51585e.png" />
 </div>
 </div>
 <p>Za povratak na podrazumevani stil koristimo:</p>
@@ -806,24 +765,6 @@ observer.observe(document.body, {
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>{&#39;eps&#39;: &#39;Encapsulated Postscript&#39;,
- &#39;jpg&#39;: &#39;Joint Photographic Experts Group&#39;,
- &#39;jpeg&#39;: &#39;Joint Photographic Experts Group&#39;,
- &#39;pdf&#39;: &#39;Portable Document Format&#39;,
- &#39;pgf&#39;: &#39;PGF code for LaTeX&#39;,
- &#39;png&#39;: &#39;Portable Network Graphics&#39;,
- &#39;ps&#39;: &#39;Postscript&#39;,
- &#39;raw&#39;: &#39;Raw RGBA bitmap&#39;,
- &#39;rgba&#39;: &#39;Raw RGBA bitmap&#39;,
- &#39;svg&#39;: &#39;Scalable Vector Graphics&#39;,
- &#39;svgz&#39;: &#39;Scalable Vector Graphics&#39;,
- &#39;tif&#39;: &#39;Tagged Image File Format&#39;,
- &#39;tiff&#39;: &#39;Tagged Image File Format&#39;,
- &#39;webp&#39;: &#39;WebP Image Format&#39;}
-</pre></div>
-</div>
-</div>
 </div>
 </section>
 </section>
@@ -849,9 +790,6 @@ observer.observe(document.body, {
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<img alt="_images/40807fe58b62f2f74655051fb564a05ee50267d4528a25322aa94e32cdd0b2b8.png" src="_images/40807fe58b62f2f74655051fb564a05ee50267d4528a25322aa94e32cdd0b2b8.png" />
-</div>
 </div>
 <p>Važno je napomenuti da ovaj interfejs sadrži <em>status</em>: on prati ,,trenutnu’’ figuru i osnovu, gde se primenjuju sve <code class="docutils literal notranslate"><span class="pre">plt</span></code> komande. Možete dobiti referencu na ove elemente pomoću <code class="docutils literal notranslate"><span class="pre">plt.gcf()</span></code> (dobijate trenutnu cifru) i <code class="docutils literal notranslate"><span class="pre">plt.gca()</span></code> (dobijte trenutne osnove) rutine.</p>
 <p>Iako je ovaj interfejs sa statusom brz i prikladan za jednostavne crteže, lako je pokrenuti probleme. Na primer, kada se kreira drugi panel, kako se možemo vratiti i dodati nešto prvom? To je moguće u interfejsu u stilu MATLAB, ali pomalo nezgrapno. Srećom, postoji bolji način.</p>
@@ -871,9 +809,6 @@ observer.observe(document.body, {
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<img alt="_images/875b74f96db3a9775bceb58377f01fbf757d4341811db0c975d716f1e48f4dc7.png" src="_images/875b74f96db3a9775bceb58377f01fbf757d4341811db0c975d716f1e48f4dc7.png" />
-</div>
 </div>
 <p>Za jednostavnije grafike, izbor stila je uglavnom stvar preferencija, ali objektno orijentisani pristup može postati potreba kako grafici postaju sve više komplikovaniji. Kroz ovo poglavlje ćemo se prebacivati između MATLAB stila i objektno orijentisanog interfejsa, u zavisnosti od toga šta je najpogodnije. U većini slučajeva, razlika je mala kao i prebacivanje <code class="docutils literal notranslate"><span class="pre">plt.plot()</span></code> na <code class="docutils literal notranslate"><span class="pre">ax.plot</span> <span class="pre">()</span></code>, ali ima nekoliko dogovora koje ćemo istaknuti kad se pojave u sledećim odeljcima.</p>
 </section>
@@ -888,9 +823,6 @@ observer.observe(document.body, {
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<img alt="_images/745e0433e802774b1118214f0e981c5b0aa0f3b1e4894aa569c78391ab9245d5.png" src="_images/745e0433e802774b1118214f0e981c5b0aa0f3b1e4894aa569c78391ab9245d5.png" />
-</div>
 </div>
 <p>ili, alternativno u jednom potezu</p>
 <div class="cell docutils container">
@@ -898,9 +830,6 @@ observer.observe(document.body, {
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span><span class="mi">3</span><span class="p">))</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<img alt="_images/745e0433e802774b1118214f0e981c5b0aa0f3b1e4894aa569c78391ab9245d5.png" src="_images/745e0433e802774b1118214f0e981c5b0aa0f3b1e4894aa569c78391ab9245d5.png" />
 </div>
 </div>
 <p>U Matplotlibu, <em>figura</em> (instanca klase <code class="docutils literal notranslate"><span class="pre">plt.Figure</span></code>) može se smatrati za pojedinačni kontejner koji sadrži sve objekte koji predstavljaju osnove, grafiku, tekst i etikete. <em>Osnove (axes)</em> (instanca klase  <code class="docutils literal notranslate"><span class="pre">plt.Axes</span></code>) je ono što vidimo gore iznad na slici: ograničenje okvira sa tikovima i labelama, koja će na kraju sadržati grafikon. Ime promenljive <code class="docutils literal notranslate"><span class="pre">fig</span></code> se odnosi na instancu figure, a <code class="docutils literal notranslate"><span class="pre">ax</span></code> se odnosi na instancu osnove ili grupu instanci osnova.</p>
@@ -914,9 +843,6 @@ observer.observe(document.body, {
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<img alt="_images/75992f2723ba9653197e4d00e5af1ef95283f25f19619f991eb585e4a03a3834.png" src="_images/75992f2723ba9653197e4d00e5af1ef95283f25f19619f991eb585e4a03a3834.png" />
-</div>
 </div>
 <p>Alternativno, možemo koristiti pylab interfejs i dozvoliti da se kreiraju slika i ose u pozadini:</p>
 <div class="cell docutils container">
@@ -925,9 +851,6 @@ observer.observe(document.body, {
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<img alt="_images/4ce7095007f1ae4250ae1475ff79508706a8958137108877043b192bbf3296eb.png" src="_images/4ce7095007f1ae4250ae1475ff79508706a8958137108877043b192bbf3296eb.png" />
 </div>
 </div>
 <p>Tipično, kreiramo novu figuru preko jedne od sledećih funkcija</p>
@@ -941,14 +864,6 @@ observer.observe(document.body, {
                                <span class="p">[</span><span class="s1">&#39;left&#39;</span><span class="p">,</span> <span class="s1">&#39;right_bottom&#39;</span><span class="p">]])</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;Figure size 640x480 with 0 Axes&gt;
-</pre></div>
-</div>
-<img alt="_images/192704769d27e7af5d6461e749c1374730d737d157e70c1641812b512b58eb78.png" src="_images/192704769d27e7af5d6461e749c1374730d737d157e70c1641812b512b58eb78.png" />
-<img alt="_images/e6c1e2c86e5923f5e8b4f3e2d7198727e12b201ff51c4b6d437cae4c4717f5f7.png" src="_images/e6c1e2c86e5923f5e8b4f3e2d7198727e12b201ff51c4b6d437cae4c4717f5f7.png" />
-<img alt="_images/d023e676566c5763df9b4bce536201778d57a29586962f794a72a3689c3ac38c.png" src="_images/d023e676566c5763df9b4bce536201778d57a29586962f794a72a3689c3ac38c.png" />
 </div>
 </div>
 <section id="podesavanje-grafika-boje-linija-i-stilovi">
@@ -964,9 +879,6 @@ observer.observe(document.body, {
 <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">x</span> <span class="o">-</span> <span class="mi">5</span><span class="p">,</span> <span class="n">c</span><span class="o">=</span><span class="s1">&#39;chartreuse&#39;</span><span class="p">);</span> <span class="c1"># podržana su i sva HTML imena boja</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<img alt="_images/d77a4a31e045a983d5dd92a9dc6077acb7db1e01f84fa083165f0afa8f8d8752.png" src="_images/d77a4a31e045a983d5dd92a9dc6077acb7db1e01f84fa083165f0afa8f8d8752.png" />
 </div>
 </div>
 <p>Ako nije navedena boja, Matplotlib će automatski proći kroz podrazumevani skup boja za više linija. Slično tome, stil linije možete prilagoditi pomoću ključne reči <code class="docutils literal notranslate"><span class="pre">linestyle</span></code> (ili samo <code class="docutils literal notranslate"><span class="pre">ls</span></code>):</p>
@@ -985,9 +897,6 @@ observer.observe(document.body, {
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<img alt="_images/be014538f3ddc58e1e35c789f91a4afa24ca31458aac49163960c2f0200b0835.png" src="_images/be014538f3ddc58e1e35c789f91a4afa24ca31458aac49163960c2f0200b0835.png" />
-</div>
 </div>
 <p>Ako želite da budete izuzetno kratki, <code class="docutils literal notranslate"><span class="pre">linestyle</span></code> i <code class="docutils literal notranslate"><span class="pre">color</span></code> kodovi mogu se kombinovati u jedan neključni argument za funkciju <code class="docutils literal notranslate"><span class="pre">plt.plot()</span></code>:</p>
 <div class="cell docutils container">
@@ -998,9 +907,6 @@ observer.observe(document.body, {
 <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">x</span><span class="o">/</span><span class="mi">3</span> <span class="o">+</span> <span class="mi">4</span><span class="p">,</span> <span class="s1">&#39;:r&#39;</span><span class="p">);</span> <span class="c1"># dotted red</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<img alt="_images/da742f31a083e67f81fe5b998c7a7f1b74fb5ad1d3a27a92dc8734e9300efd46.png" src="_images/da742f31a083e67f81fe5b998c7a7f1b74fb5ad1d3a27a92dc8734e9300efd46.png" />
 </div>
 </div>
 <p>Ovi jednoznakovni kodovi boja odražavaju standardne skraćenice u RGB-u (Crvena/Zelena/Plava) i CMYK (Cijan/Magenta/Žuta/crna) sistem boja, obično se koristi za digitalnu grafiku u boji.</p>
@@ -1095,12 +1001,6 @@ observer.observe(document.body, {
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(-1.5, 1.5)
-</pre></div>
-</div>
-<img alt="_images/c61226be05cd4732404afbc1e59d428d5a583b3aca7c48e3bc18b8027a19141c.png" src="_images/c61226be05cd4732404afbc1e59d428d5a583b3aca7c48e3bc18b8027a19141c.png" />
-</div>
 </div>
 <p>Ako iz nekog razloga želite da se bilo koja osa prikazuje unazad, možete jednostavno obrnuti redosled argumenata:</p>
 <div class="cell docutils container">
@@ -1110,9 +1010,6 @@ observer.observe(document.body, {
 <span class="n">plt</span><span class="o">.</span><span class="n">ylim</span><span class="p">(</span><span class="mf">1.2</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.2</span><span class="p">);</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<img alt="_images/231c7ad12a40086245e8af2baa2ac438dc307954d78b887abb83283de5dea176.png" src="_images/231c7ad12a40086245e8af2baa2ac438dc307954d78b887abb83283de5dea176.png" />
 </div>
 </div>
 <p>Korisna srodna metoda je <code class="docutils literal notranslate"><span class="pre">plt.axis()</span></code> (ovde imajte na umu potencijalnu zabunu između <em>axes</em> sa <em>e</em>, a <em>axis</em> sa <em>i</em>). Metoda <code class="docutils literal notranslate"><span class="pre">plt.axis()</span></code> vam omogućava da postavite <code class="docutils literal notranslate"><span class="pre">x</span></code> i <code class="docutils literal notranslate"><span class="pre">y</span></code> ograničenja jednim pozivom, prosleđivanjem liste koja navodi <code class="docutils literal notranslate"><span class="pre">[xmin,</span> <span class="pre">xmax,</span> <span class="pre">ymin,</span> <span class="pre">ymax]</span></code>:</p>
@@ -1124,9 +1021,6 @@ observer.observe(document.body, {
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<img alt="_images/c61226be05cd4732404afbc1e59d428d5a583b3aca7c48e3bc18b8027a19141c.png" src="_images/c61226be05cd4732404afbc1e59d428d5a583b3aca7c48e3bc18b8027a19141c.png" />
-</div>
 </div>
 <p>Metoda <code class="docutils literal notranslate"><span class="pre">plt.axis()</span></code> ide i dalje od ovoga, omogućavajući vam da stvari radite automatski stežući granice oko trenutnog grafikona:</p>
 <div class="cell docutils container">
@@ -1137,9 +1031,6 @@ observer.observe(document.body, {
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<img alt="_images/75992f2723ba9653197e4d00e5af1ef95283f25f19619f991eb585e4a03a3834.png" src="_images/75992f2723ba9653197e4d00e5af1ef95283f25f19619f991eb585e4a03a3834.png" />
-</div>
 </div>
 <p>Omogućava čak i specifikacije višeg nivoa, kao što je osiguravanje jednakog odnosa širine i visine tj., da je na vašem ekranu jedna jedinica u <code class="docutils literal notranslate"><span class="pre">x</span></code> jednaka jedinici u <code class="docutils literal notranslate"><span class="pre">y</span></code>:</p>
 <div class="cell docutils container">
@@ -1149,9 +1040,6 @@ observer.observe(document.body, {
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<img alt="_images/bdab632ef991c474fe30e7d58f40555c2e9f85cad69cd425b7dfa27dca262b27.png" src="_images/bdab632ef991c474fe30e7d58f40555c2e9f85cad69cd425b7dfa27dca262b27.png" />
 </div>
 </div>
 <p>Za više informacija o ograničenjima osi i ostalim mogućnostima <code class="docutils literal notranslate"><span class="pre">plt.axis()</span></code> metoda, pogledajte docstring <code class="docutils literal notranslate"><span class="pre">plt.axis().</span></code></p>
@@ -1169,9 +1057,6 @@ observer.observe(document.body, {
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<img alt="_images/c63128a9895874b6ada678f9b6e6234396e9ff0a85e7b17fb12f6a044527f6fc.png" src="_images/c63128a9895874b6ada678f9b6e6234396e9ff0a85e7b17fb12f6a044527f6fc.png" />
-</div>
 </div>
 <p>Možete da prilagodite položaj, veličinu i stil ovih nalepnica koristeći opcione argumente funkcija. Za više informacija pogledajte Matplotlib dokumentaciju i docstrings svake od ovih funkcija.</p>
 <p>Kada se u okviru jednog axes objekta prikazuje više linija, može biti korisno napraviti legendu grafika koja označava svaki tip linije. Opet, Matplotlib ima ugrađeni način da brzo stvori takvu legendu. To se vrši metodom (pogađate) <code class="docutils literal notranslate"><span class="pre">plt.legend().</span></code>  Iako postoji nekoliko valjanih načina da se ovo koristi, najlakše je odrediti oznaku svakog reda pomoću ključne reči label funkcije plot:</p>
@@ -1184,9 +1069,6 @@ observer.observe(document.body, {
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<img alt="_images/a0f40e44e65ab4e77bab904db9434c20fee3b401bd5bfa05e2d11570a7f00adc.png" src="_images/a0f40e44e65ab4e77bab904db9434c20fee3b401bd5bfa05e2d11570a7f00adc.png" />
 </div>
 </div>
 <p>Kao što vidite, funkcija <code class="docutils literal notranslate"><span class="pre">plt.legend()</span></code> prati stil linije i boju, i podudara ih sa tačnom oznakom. Više informacija o specificiranju i formatiranju Legende grafikona mogu se naći u docstringu <code class="docutils literal notranslate"><span class="pre">plt.legend().</span></code></p>
@@ -1231,9 +1113,6 @@ ograničenja, oznaka i naslova su malo izmenjene. Za prelazak između funkcija u
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<img alt="_images/18749020407b5a0d16a2a665fe5d5f81e15ea76f3ccb28cc8e725c8f79d45603.png" src="_images/18749020407b5a0d16a2a665fe5d5f81e15ea76f3ccb28cc8e725c8f79d45603.png" />
-</div>
 </div>
 <p>Treći argument u pozivu funkcije je znak koji predstavlja vrstu simbola koristi se za crtanje. Kao što možete odrediti opcije poput ’-’ i ’-’ za kontrolu stila linije, stil markera ima svoj skup kodova sa kratkim stringovima. Cela lista dostupnih simbola mogu se videti u dokumentaciji <code class="docutils literal notranslate"><span class="pre">plt.plot</span></code> ili u Matplotlib-ovoj dokumentacija na mreži. Većina mogućnosti je prilično intuitivna, a mi ćemo pokazati neke od najčešćih:</p>
 </section>
@@ -1245,12 +1124,6 @@ ograničenja, oznaka i naslova su malo izmenjene. Za prelazak između funkcija u
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">marker</span><span class="o">=</span><span class="s1">&#39;o&#39;</span><span class="p">)</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;matplotlib.collections.PathCollection at 0x13f04ee8050&gt;
-</pre></div>
-</div>
-<img alt="_images/27e749a6340bccb9a3d11bb377b8302bb2c7c938f7543d578bd2e99138ead611.png" src="_images/27e749a6340bccb9a3d11bb377b8302bb2c7c938f7543d578bd2e99138ead611.png" />
 </div>
 </div>
 <p>Primarna razlika <code class="docutils literal notranslate"><span class="pre">plt.scatter</span></code> u odnosu na <code class="docutils literal notranslate"><span class="pre">plt.plot</span></code> je u tome što se može koristiti za stvaranje dijagrama rasturanja gde se svojstva svake pojedinačne tačke (veličina, boja lica, boja ivica, itd.) mogu pojedinačno kontrolisati ili mapirati.</p>
@@ -1267,9 +1140,6 @@ ograničenja, oznaka i naslova su malo izmenjene. Za prelazak između funkcija u
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<img alt="_images/18f21f54c369f198988f91da46e6318ea2178b59ca1759e973e69497d073c0e9.png" src="_images/18f21f54c369f198988f91da46e6318ea2178b59ca1759e973e69497d073c0e9.png" />
-</div>
 </div>
 <p>Primetite da se argument boje automatski preslikava na skalu boja (prikazano ovde naredbom <code class="docutils literal notranslate"><span class="pre">colorbar()</span></code> ), a argument veličine dat je u pikselima. Na ovaj način, boja i veličina tačaka mogu se koristiti za prenos informacija u vizualizaciji, odnosno kako bi ilustrovali višedimenzionalne podatke.</p>
 </section>
@@ -1280,7 +1150,6 @@ ograničenja, oznaka i naslova su malo izmenjene. Za prelazak između funkcija u
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">style</span><span class="o">.</span><span class="n">use</span><span class="p">(</span><span class="s1">&#39;classic&#39;</span><span class="p">)</span>
-
 <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">seed</span><span class="p">(</span><span class="mi">2022</span><span class="p">)</span>
 <span class="n">data</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">randn</span><span class="p">(</span><span class="mi">1000</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span>
 </pre></div>
@@ -1289,18 +1158,29 @@ ograničenja, oznaka i naslova su malo izmenjene. Za prelazak između funkcija u
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">n</span><span class="p">,</span> <span class="n">bins</span><span class="p">,</span> <span class="n">patches</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(array([  7.,  38., 108., 206., 234., 215., 128.,  51.,  12.,   1.]),
- array([-2.9574 , -2.31475, -1.6721 , -1.02945, -0.3868 ,  0.25585,
-         0.8985 ,  1.54115,  2.1838 ,  2.82645,  3.4691 ]),
- &lt;BarContainer object of 10 artists&gt;)
+<img alt="_images/0653f63ce951360f4f687314ac9c65a5a1aab042facc132007065adafc1f4677.png" src="_images/0653f63ce951360f4f687314ac9c65a5a1aab042facc132007065adafc1f4677.png" />
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">n</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">bins</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">patches</span><span class="p">)</span>
 </pre></div>
 </div>
-<img alt="_images/0fcda48f5beffb5c17c4a44deffd0d9830223d635922be87f9f2276badb6b8a7.png" src="_images/0fcda48f5beffb5c17c4a44deffd0d9830223d635922be87f9f2276badb6b8a7.png" />
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[  7.  38. 108. 206. 234. 215. 128.  51.  12.   1.]
+[-2.9574  -2.31475 -1.6721  -1.02945 -0.3868   0.25585  0.8985   1.54115
+  2.1838   2.82645  3.4691 ]
+&lt;BarContainer object of 10 artists&gt;
+</pre></div>
+</div>
 </div>
 </div>
 <p>Funkcija <code class="docutils literal notranslate"><span class="pre">hist()</span></code> ima mnogo opcija za podešavanje i izračunavanja i prikaza; evo primera prilagođenijeg histograma:</p>
@@ -1321,10 +1201,10 @@ ograničenja, oznaka i naslova su malo izmenjene. Za prelazak između funkcija u
          1.32693333,  1.54115   ,  1.75536667,  1.96958333,  2.1838    ,
          2.39801667,  2.61223333,  2.82645   ,  3.04066667,  3.25488333,
          3.4691    ]),
- [&lt;matplotlib.patches.Polygon at 0x13f04ab9ee0&gt;])
+ [&lt;matplotlib.patches.Polygon at 0x2935f460050&gt;])
 </pre></div>
 </div>
-<img alt="_images/baa30b67eae02ca63773b69db22d0e0a6078777f050a222f58e820b10fa527b6.png" src="_images/baa30b67eae02ca63773b69db22d0e0a6078777f050a222f58e820b10fa527b6.png" />
+<img alt="_images/926962091803e527e5e99d7502a2747fd0d8f382958fd05493c36dbd55aecbb2.png" src="_images/926962091803e527e5e99d7502a2747fd0d8f382958fd05493c36dbd55aecbb2.png" />
 </div>
 </div>
 <p>Dokumentacija <code class="docutils literal notranslate"><span class="pre">plt.hist</span></code> sadrži više informacija o drugim dostupnim opcijama prilagođavanja. Smatram da je ova kombinacija <code class="docutils literal notranslate"><span class="pre">histtype</span> <span class="pre">=</span> <span class="pre">'stepfilled'</span></code> zajedno sa izvesnom transparentnošću <code class="docutils literal notranslate"><span class="pre">alfa</span></code> veoma korisna pri upoređivanju histograma nekoliko distribucija:</p>
@@ -1357,10 +1237,10 @@ ograničenja, oznaka i naslova su malo izmenjene. Za prelazak između funkcija u
          6.73993409,  7.05188574,  7.3638374 ,  7.67578906,  7.98774072,
          8.29969237,  8.61164403,  8.92359569,  9.23554735,  9.547499  ,
          9.85945066]),
- [&lt;matplotlib.patches.Polygon at 0x13f04ae6810&gt;])
+ [&lt;matplotlib.patches.Polygon at 0x2936156bc50&gt;])
 </pre></div>
 </div>
-<img alt="_images/8a7e0a3d6df3f40a6cb5d156d103141a6c4876db8bbda60364966f329c61ee18.png" src="_images/8a7e0a3d6df3f40a6cb5d156d103141a6c4876db8bbda60364966f329c61ee18.png" />
+<img alt="_images/4d5c7d0b1b598837f2ceb6bd88ac01b853fbd84420f3c7e73e788786982b2dc6.png" src="_images/4d5c7d0b1b598837f2ceb6bd88ac01b853fbd84420f3c7e73e788786982b2dc6.png" />
 </div>
 </div>
 </section>
@@ -1381,7 +1261,7 @@ ograničenja, oznaka i naslova su malo izmenjene. Za prelazak između funkcija u
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/6a22e61c3308d4abea60b4c5634172b67d6fd981292116bcc1f29c41b61c4bfa.png" src="_images/6a22e61c3308d4abea60b4c5634172b67d6fd981292116bcc1f29c41b61c4bfa.png" />
+<img alt="_images/e7615fed1ee2462dcbe4b588360ced9b84e0870fa328e630438d6ee0edb5670f.png" src="_images/e7615fed1ee2462dcbe4b588360ced9b84e0870fa328e630438d6ee0edb5670f.png" />
 </div>
 </div>
 <p>Postoji mnogo načina na koje bismo želeli da prilagodimo takvu legendu. Na primer, možemo odrediti lokaciju i isključiti okvir:</p>
@@ -1393,7 +1273,7 @@ ograničenja, oznaka i naslova su malo izmenjene. Za prelazak između funkcija u
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/a0d8987395a4a01bc3da7f6ef3b5185dd7fd6d99b4d8d0f23e4e50b30db48bc0.png" src="_images/a0d8987395a4a01bc3da7f6ef3b5185dd7fd6d99b4d8d0f23e4e50b30db48bc0.png" />
+<img alt="_images/fcb505a66f4b98a093274551fb783597a473f5741e9fe960221e19e49f8ea9ab.png" src="_images/fcb505a66f4b98a093274551fb783597a473f5741e9fe960221e19e49f8ea9ab.png" />
 </div>
 </div>
 <p>Komandom <code class="docutils literal notranslate"><span class="pre">ncol</span></code> možemo da odredimo broj kolona u legendi:</p>
@@ -1405,7 +1285,7 @@ ograničenja, oznaka i naslova su malo izmenjene. Za prelazak između funkcija u
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/d2e7587c9aa6705043fabab6e35ca1f9aae8dc7ef7e8307283197f59c4336fe5.png" src="_images/d2e7587c9aa6705043fabab6e35ca1f9aae8dc7ef7e8307283197f59c4336fe5.png" />
+<img alt="_images/40828dc82e183a3074c3859c0b08ce81222bf64b9c41f1f6ea9733ea09587bab.png" src="_images/40828dc82e183a3074c3859c0b08ce81222bf64b9c41f1f6ea9733ea09587bab.png" />
 </div>
 </div>
 <p>Možemo koristiti zaobljeni okvir (<code class="docutils literal notranslate"><span class="pre">fancybox</span></code>) ili dodati senku, promeniti prozirnost (alfa vrednost) okvira ili promenite pozadinu (padding) oko teksta:</p>
@@ -1417,7 +1297,7 @@ ograničenja, oznaka i naslova su malo izmenjene. Za prelazak između funkcija u
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/374759cb872efc22e79ff76bfa19cfad123e4189e27e7d2c6261501e66798178.png" src="_images/374759cb872efc22e79ff76bfa19cfad123e4189e27e7d2c6261501e66798178.png" />
+<img alt="_images/4cbdb9337e4424438b3de5883ca69e1302d5aa2fa9ec12eb53da94b5e4b14cb3.png" src="_images/4cbdb9337e4424438b3de5883ca69e1302d5aa2fa9ec12eb53da94b5e4b14cb3.png" />
 </div>
 </div>
 <p>Za više informacija o dostupnim opcijama legende pogledajte docstring <code class="docutils literal notranslate"><span class="pre">plt.legend</span></code>.</p>
@@ -1446,7 +1326,7 @@ funkcija koje ćemo koristiti:</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/4a9439f131fdcced8b20da8ab465ca9f6c35a22c065844d55f9eb11e2e997a00.png" src="_images/4a9439f131fdcced8b20da8ab465ca9f6c35a22c065844d55f9eb11e2e997a00.png" />
+<img alt="_images/f4f7b58fa1057cbb1fbc6ebddf32b1389e3638ec11f078387a3b8adb75c24c28.png" src="_images/f4f7b58fa1057cbb1fbc6ebddf32b1389e3638ec11f078387a3b8adb75c24c28.png" />
 </div>
 </div>
 <p>Komanda <code class="docutils literal notranslate"><span class="pre">plt.subplots_adjust</span></code> može se koristiti za podešavanje razmaka između ove parcele. Sledeći kod (čiji je rezultat prikazan na sledećoj slici) koristi ekvivalentna objektno orijentisana naredba, <code class="docutils literal notranslate"><span class="pre">fig.add_subplot()</span></code>:</p>
@@ -1461,7 +1341,7 @@ funkcija koje ćemo koristiti:</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/3ba9e822fe5dba7514306067ec14f1f13a93e170fb3ae9a787011e2ee2f584b4.png" src="_images/3ba9e822fe5dba7514306067ec14f1f13a93e170fb3ae9a787011e2ee2f584b4.png" />
+<img alt="_images/0d0d1ea87037282ff18c1861a6317c1e7db4333f0256fd6c770029bf02db78cb.png" src="_images/0d0d1ea87037282ff18c1861a6317c1e7db4333f0256fd6c770029bf02db78cb.png" />
 </div>
 </div>
 <p>Koristili smo <code class="docutils literal notranslate"><span class="pre">hspace</span></code> i <code class="docutils literal notranslate"><span class="pre">vspace</span></code> argumente <code class="docutils literal notranslate"><span class="pre">plt.subplots_adjust</span></code>, koji preciziraju razmak duž visine i širine slike, u jedinicama veličine podgrafika (u u ovom slučaju prostor je 40% širine i visine
@@ -1478,7 +1358,7 @@ podgrafika).</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/2e787754d18abcf878461baac3ed87949b9a65fe10b20bca5efbb56ef2760313.png" src="_images/2e787754d18abcf878461baac3ed87949b9a65fe10b20bca5efbb56ef2760313.png" />
+<img alt="_images/4dd798adb9c8b9f006ed07197adb2557da501f3175482f669fb8e0678c11464d.png" src="_images/4dd798adb9c8b9f006ed07197adb2557da501f3175482f669fb8e0678c11464d.png" />
 </div>
 </div>
 <p>Imajte na umu da smo specificiranjem <code class="docutils literal notranslate"><span class="pre">sharex</span></code> i <code class="docutils literal notranslate"><span class="pre">sharey</span></code> automatski uklonili unutrašnje oznake na mreži da bi parcela bila čistija. Dobijena mreža instanci osa se vraća unutar NumPy niza, omogućavajući pogodnu specifikaciju željenih osa pomoću notacija indeksiranja standardnog niza:</p>
@@ -1493,7 +1373,7 @@ podgrafika).</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/3816754d8952ca2f9e9b419566d325927818877d43134d45b2489890ac24a2e8.png" src="_images/3816754d8952ca2f9e9b419566d325927818877d43134d45b2489890ac24a2e8.png" />
+<img alt="_images/355226a3f799c491137745dc2aa398c7e79ca23e58f10e5ba745334a7cd76fc7.png" src="_images/355226a3f799c491137745dc2aa398c7e79ca23e58f10e5ba745334a7cd76fc7.png" />
 </div>
 </div>
 <p>U poređenju sa <code class="docutils literal notranslate"><span class="pre">plt.subplot()</span></code>, <code class="docutils literal notranslate"><span class="pre">plt.subplots()</span></code> je konzistentniji sa Pithonovim konvencionalnim indeksiranjem zasnovanim na 0.</p>
@@ -1553,7 +1433,7 @@ podgrafika).</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/829066d9332111a767ca287abd7c2a6c34152d3f8e7c8682f9436332d26624ce.png" src="_images/829066d9332111a767ca287abd7c2a6c34152d3f8e7c8682f9436332d26624ce.png" />
+<img alt="_images/4a8b519bbabd53302519c41615bb2c1419efa278a0c0c757520b06f58dc016f3.png" src="_images/4a8b519bbabd53302519c41615bb2c1419efa278a0c0c757520b06f58dc016f3.png" />
 </div>
 </div>
 <section id="stekovani-stubicasti-dijagram-dijagram-naslagane-trake">
@@ -1581,7 +1461,7 @@ podgrafika).</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/b365452bf924a3d392b2343aa311fd8360a1f1c6c6a953262b1fe1ba8f0a487c.png" src="_images/b365452bf924a3d392b2343aa311fd8360a1f1c6c6a953262b1fe1ba8f0a487c.png" />
+<img alt="_images/bfe5d83b088504aaeaec04674ad49794e442ee99d9b51231a9431673c9afb742.png" src="_images/bfe5d83b088504aaeaec04674ad49794e442ee99d9b51231a9431673c9afb742.png" />
 </div>
 </div>
 <p>Evo još jednog primera:</p>
@@ -1600,7 +1480,35 @@ podgrafika).</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/128c89ab8446c785fea8e123670d41dc96e0271b4753c3b5a18ed5b57d06a986.png" src="_images/128c89ab8446c785fea8e123670d41dc96e0271b4753c3b5a18ed5b57d06a986.png" />
+<img alt="_images/23ecfc76ef5593572c5be6e3889f021533a7689e9a9c23d0aa1b9f0ca8e785ff.png" src="_images/23ecfc76ef5593572c5be6e3889f021533a7689e9a9c23d0aa1b9f0ca8e785ff.png" />
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Novo !</span>
+
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="n">data</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="p">[</span><span class="mi">30</span><span class="p">,</span> <span class="mi">25</span><span class="p">,</span> <span class="mi">50</span><span class="p">,</span> <span class="mi">20</span><span class="p">],</span>
+    <span class="p">[</span><span class="mi">40</span><span class="p">,</span> <span class="mi">23</span><span class="p">,</span> <span class="mi">51</span><span class="p">,</span> <span class="mi">17</span><span class="p">],</span>
+    <span class="p">[</span><span class="mi">35</span><span class="p">,</span> <span class="mi">22</span><span class="p">,</span> <span class="mi">45</span><span class="p">,</span> <span class="mi">19</span><span class="p">]</span>
+<span class="p">]</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">grouped_bar</span><span class="p">(</span>
+    <span class="n">data</span><span class="p">,</span>
+    <span class="n">tick_labels</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;London&#39;</span><span class="p">,</span> <span class="s1">&#39;Peking&#39;</span><span class="p">,</span> <span class="s1">&#39;Rio&#39;</span><span class="p">,</span> <span class="s1">&#39;Tokio&#39;</span><span class="p">],</span>
+    <span class="n">colors</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;r&#39;</span><span class="p">,</span> <span class="s1">&#39;g&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">]</span>
+<span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">tick_params</span><span class="p">(</span><span class="n">bottom</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/b7457bc3f2ec461d3c057661107cf3b16d475a2748dfb4e5fbede6fd8d84d45d.png" src="_images/b7457bc3f2ec461d3c057661107cf3b16d475a2748dfb4e5fbede6fd8d84d45d.png" />
 </div>
 </div>
 <div class="cell docutils container">
@@ -1615,7 +1523,7 @@ podgrafika).</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/db0a77f7ab8fd1842394aa5c401d460e6bc7a79af06b5af311989d57b5becea7.png" src="_images/db0a77f7ab8fd1842394aa5c401d460e6bc7a79af06b5af311989d57b5becea7.png" />
+<img alt="_images/0cb70c2b47b9c1973314193004b6ac20339ac662c30d9583931dc4646afc5ae3.png" src="_images/0cb70c2b47b9c1973314193004b6ac20339ac662c30d9583931dc4646afc5ae3.png" />
 </div>
 </div>
 </section>
@@ -1650,7 +1558,7 @@ Podrazumevani početni ugao je 0, što bi započelo presek „Žabe” na poziti
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/7fc1e316b3b64961ecd32dcd03b32de1ed4acd79ffd01219ad8690a8b88b278c.png" src="_images/7fc1e316b3b64961ecd32dcd03b32de1ed4acd79ffd01219ad8690a8b88b278c.png" />
+<img alt="_images/10d65baac56f3b984efce3f0727185eb6d61daf3f6245ea0cfdda8fe3decbe8d.png" src="_images/10d65baac56f3b984efce3f0727185eb6d61daf3f6245ea0cfdda8fe3decbe8d.png" />
 </div>
 </div>
 <p>Legende dodajemo jednostavno funkciom <code class="docutils literal notranslate"><span class="pre">plt.legend</span></code>:</p>
@@ -1668,7 +1576,7 @@ Podrazumevani početni ugao je 0, što bi započelo presek „Žabe” na poziti
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/51e6053d270ba7f222b1fbbf2022c5177eac2a3306d747abfc895a82a0f4c1c1.png" src="_images/51e6053d270ba7f222b1fbbf2022c5177eac2a3306d747abfc895a82a0f4c1c1.png" />
+<img alt="_images/5ab9178ba8285dde44e540775328346c31c9e81d9004e370144df3f28d05258a.png" src="_images/5ab9178ba8285dde44e540775328346c31c9e81d9004e370144df3f28d05258a.png" />
 </div>
 </div>
 <p>Ako želimo da prikažemo samo deo pite svi podaci moraju biti u intervalu [0,1], njihov zbir ne može preći 1, a parametar <code class="docutils literal notranslate"><span class="pre">normalize</span></code> postavljen na <code class="docutils literal notranslate"><span class="pre">False</span></code>.</p>
@@ -1681,7 +1589,7 @@ Podrazumevani početni ugao je 0, što bi započelo presek „Žabe” na poziti
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/75b6616b405e593e904fb720b27ed3243fce29200c25a6740427158b1f2a8296.png" src="_images/75b6616b405e593e904fb720b27ed3243fce29200c25a6740427158b1f2a8296.png" />
+<img alt="_images/55fe7e7bdb63992e43c2e01e832a984309fae445d636ad9d02071d0d565dc5ee.png" src="_images/55fe7e7bdb63992e43c2e01e832a984309fae445d636ad9d02071d0d565dc5ee.png" />
 </div>
 </div>
 </section>
@@ -1701,7 +1609,7 @@ Podrazumevani početni ugao je 0, što bi započelo presek „Žabe” na poziti
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/053103f221d0cd10991ad6d0c97310e7c9460ef8fcb4bb70b8f2818d8ce7abae.png" src="_images/053103f221d0cd10991ad6d0c97310e7c9460ef8fcb4bb70b8f2818d8ce7abae.png" />
+<img alt="_images/70f58078477c54a20955acfbbc2acd634d6f6725f09c24677aa79473c1f4ee75.png" src="_images/70f58078477c54a20955acfbbc2acd634d6f6725f09c24677aa79473c1f4ee75.png" />
 </div>
 </div>
 <p>Matplotlib ima sopstvenu implementaciju boxplot-a. Okvirni dijagram prikazuje medijanu (percentil 50%) sa crvenom linijom. Kutija predstavlja Q1 i Q3 (percentili 25 i 75), a brkovi daju predstavu o opsegu podataka (Q1 - 1.5IQR i Q3 + 1.5IQR, gde je IQR interkvartilna razlika). Takođe primetite da su uzorci izvan ovog opsega prikazani kao markeri (oni se nazivaju outieri (letači)).</p>
@@ -1718,7 +1626,7 @@ tekstualni niz <code class="docutils literal notranslate"><span class="pre">text
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/383b2aeed70775821fb661dbee7e5219df98099b9127ee0e51e63368c4074750.png" src="_images/383b2aeed70775821fb661dbee7e5219df98099b9127ee0e51e63368c4074750.png" />
+<img alt="_images/5874d5bfec2b215399b1db3c1db57eb0a01a2fa9d117018161198979d8f08218.png" src="_images/5874d5bfec2b215399b1db3c1db57eb0a01a2fa9d117018161198979d8f08218.png" />
 </div>
 </div>
 <section id="anotacija">
@@ -1751,7 +1659,7 @@ tekstualni niz <code class="docutils literal notranslate"><span class="pre">text
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/6e33c8ed75cc2b87b11b3a455301cab60143de9dc23106b3374572be6bb4a56f.png" src="_images/6e33c8ed75cc2b87b11b3a455301cab60143de9dc23106b3374572be6bb4a56f.png" />
+<img alt="_images/b4974911ef4b6b209ff47dbc0b3524bed5f6c0156c1ce69b947894d5a18f0694.png" src="_images/b4974911ef4b6b209ff47dbc0b3524bed5f6c0156c1ce69b947894d5a18f0694.png" />
 </div>
 </div>
 </section>
@@ -1805,7 +1713,7 @@ tekstualni niz <code class="docutils literal notranslate"><span class="pre">text
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/929730e98a47e9dabb2d0c723111348b2c27862f57e489e9130eafd4c8b53d02.png" src="_images/929730e98a47e9dabb2d0c723111348b2c27862f57e489e9130eafd4c8b53d02.png" />
+<img alt="_images/469fc9f4142ddf0945191723a3a7be5822e5ac256b571e5cb7e0b6aa577f2006.png" src="_images/469fc9f4142ddf0945191723a3a7be5822e5ac256b571e5cb7e0b6aa577f2006.png" />
 </div>
 </div>
 <div class="cell docutils container">
@@ -1816,7 +1724,7 @@ tekstualni niz <code class="docutils literal notranslate"><span class="pre">text
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/b964d9c820391dff50045ae2763f0521bd1897058b511cfe6a2ef42cb967afaf.png" src="_images/b964d9c820391dff50045ae2763f0521bd1897058b511cfe6a2ef42cb967afaf.png" />
+<img alt="_images/13b59ba57b23c66c4b2fc61895dfb213053e8338e3e1d166d31ec762bb033fb9.png" src="_images/13b59ba57b23c66c4b2fc61895dfb213053e8338e3e1d166d31ec762bb033fb9.png" />
 </div>
 </div>
 <div class="cell docutils container">
@@ -1827,7 +1735,7 @@ tekstualni niz <code class="docutils literal notranslate"><span class="pre">text
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/b3849c01d4af5523b4e83d8a9be06c21bfc39d0fd5746209c342ab94c10f379a.png" src="_images/b3849c01d4af5523b4e83d8a9be06c21bfc39d0fd5746209c342ab94c10f379a.png" />
+<img alt="_images/3a243444aca742baf4de4128eeb68d490022c33d20f3c1b2c46fef13b81a3087.png" src="_images/3a243444aca742baf4de4128eeb68d490022c33d20f3c1b2c46fef13b81a3087.png" />
 </div>
 </div>
 <div class="cell docutils container">
@@ -1838,7 +1746,7 @@ tekstualni niz <code class="docutils literal notranslate"><span class="pre">text
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/c3348d7d28d4b4da7406e5af09253d2e2ad69a66882ff4e979538afa0a165913.png" src="_images/c3348d7d28d4b4da7406e5af09253d2e2ad69a66882ff4e979538afa0a165913.png" />
+<img alt="_images/1ca16dd472058c342b707615e916ee705ca879f28169815ba6fcfd3c34a2262b.png" src="_images/1ca16dd472058c342b707615e916ee705ca879f28169815ba6fcfd3c34a2262b.png" />
 </div>
 </div>
 <div class="cell docutils container">
@@ -1847,9 +1755,6 @@ tekstualni niz <code class="docutils literal notranslate"><span class="pre">text
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<img alt="_images/5c71960b6f56eb2dfefdbcc01686a85620e473a5db5b1c1cf65656ef5f1cb5cb.png" src="_images/5c71960b6f56eb2dfefdbcc01686a85620e473a5db5b1c1cf65656ef5f1cb5cb.png" />
 </div>
 </div>
 <br>
@@ -1894,9 +1799,6 @@ tekstualni niz <code class="docutils literal notranslate"><span class="pre">text
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<img alt="_images/d6a601071cbc8bd7f8a6514c1e28206584c3873127f950a23b7d4ba3481197a2.png" src="_images/d6a601071cbc8bd7f8a6514c1e28206584c3873127f950a23b7d4ba3481197a2.png" />
 </div>
 </div>
 <div class="admonition-vezba-2 admonition">
@@ -2000,9 +1902,6 @@ tekstualni niz <code class="docutils literal notranslate"><span class="pre">text
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<img alt="_images/f09ae59906c82b0f2d16f035cffa287c507051233a9afe68bbc4641a805934f4.png" src="_images/f09ae59906c82b0f2d16f035cffa287c507051233a9afe68bbc4641a805934f4.png" />
-</div>
 </div>
 <div class="admonition-vezba-3 admonition">
 <p class="admonition-title">Vežba 3</p>
@@ -2049,9 +1948,6 @@ tekstualni niz <code class="docutils literal notranslate"><span class="pre">text
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<img alt="_images/1f5b4bfb4571a08e5ffaae124607fbc063b25b95e8a64e7e3c72430f2bd409d3.png" src="_images/1f5b4bfb4571a08e5ffaae124607fbc063b25b95e8a64e7e3c72430f2bd409d3.png" />
 </div>
 </div>
 <div class="admonition-vezba-4 admonition">
@@ -2124,9 +2020,6 @@ tekstualni niz <code class="docutils literal notranslate"><span class="pre">text
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<img alt="_images/f7294b2d41a22c2d1a99d036768a73cc09807fc1aae184bd6632b7ebb716f679.png" src="_images/f7294b2d41a22c2d1a99d036768a73cc09807fc1aae184bd6632b7ebb716f679.png" />
 </div>
 </div>
 <div class="admonition-vezba-5 admonition">
@@ -2203,13 +2096,6 @@ tekstualni niz <code class="docutils literal notranslate"><span class="pre">text
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>C:\Users\Dragan Azdejkovic\AppData\Local\Temp\ipykernel_10100\1211434667.py:13: MatplotlibDeprecationWarning: The &#39;labels&#39; parameter of boxplot() has been renamed &#39;tick_labels&#39; since Matplotlib 3.9; support for the old name will be dropped in 3.11.
-  ax.boxplot(data, labels=[&quot;Finansije&quot;, &quot;IT&quot;, &quot;Marketing&quot;])
-</pre></div>
-</div>
-<img alt="_images/754f85b2521e62e8ac7cb8262d7852c586a438cd07855413dc7a3a32996ddb08.png" src="_images/754f85b2521e62e8ac7cb8262d7852c586a438cd07855413dc7a3a32996ddb08.png" />
 </div>
 </div>
 <p><em>Interpretacija boxplot dijagrama plata po sektorima</em></p>
@@ -2308,9 +2194,6 @@ Medijana predstavlja srednju vrednost raspodele plata u svakom sektoru.</p></li>
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<img alt="_images/9f290936fd9d4bee5c876bd6d2d9d36efd3f9b37ffa5b69b3fa7056c2f947602.png" src="_images/9f290936fd9d4bee5c876bd6d2d9d36efd3f9b37ffa5b69b3fa7056c2f947602.png" />
-</div>
 </div>
 <div class="admonition-vezba-7 admonition">
 <p class="admonition-title">Vežba 7</p>
@@ -2387,9 +2270,6 @@ Medijana predstavlja srednju vrednost raspodele plata u svakom sektoru.</p></li>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
-</div>
-<div class="cell_output docutils container">
-<img alt="_images/bfe7269390247a78b94498801d3e4cb4d6b1009090ea8d2899d4dcfe717be2b6.png" src="_images/bfe7269390247a78b94498801d3e4cb4d6b1009090ea8d2899d4dcfe717be2b6.png" />
 </div>
 </div>
 <p><em>Interpretacija</em>

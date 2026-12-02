@@ -32,10 +32,10 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=a3416100" />
     <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css?v=6644e6bb" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="_static/proof.css?v=b4b7a797" />
-    <link rel="stylesheet" type="text/css" href="_static/exercise.css?v=982b99e0" />
+    <link rel="stylesheet" type="text/css" href="_static/proof.css" />
+    <link rel="stylesheet" type="text/css" href="_static/exercise.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="_static/captions.css?v=af2bca21" />
     <link rel="stylesheet" type="text/css" href="_static/korice.css?v=c2bbcade" />
@@ -226,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="OI_25_17_NumPy.html">Uvod u NumPy</a></li>
 <li class="toctree-l1"><a class="reference internal" href="OI_25_18_Matplotlib.html">Vizuelizacija podataka sa Matplotlib-om</a></li>
 <li class="toctree-l1"><a class="reference internal" href="OI_25_19_Simulacije.html">Monte Karlo simulacije</a></li>
-<li class="toctree-l1"><a class="reference internal" href="OI_25_20_Pandas.html">Uvod u analizu podataka - 🐼 Pandas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="OI_25_20_Pandas.html">Uvod u pandas</a></li>
 <li class="toctree-l1"><a class="reference internal" href="OI_25_21_SciPy.html">Optimizacija u Pajtonu - 🧪 modul SciPy</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Mašinsko učenje</span></p>
@@ -591,7 +591,7 @@ Stabla odlučivanja (engl. decision tree) predstavljaju jedan od najčešće kor
 <figure class="align-center" id="id1">
 <a class="reference internal image-reference" href="_images/DrvoStruktura.png"><img alt="_images/DrvoStruktura.png" src="_images/DrvoStruktura.png" style="width: 600px;" /></a>
 <figcaption>
-<p><span class="caption-number">Slika 22. </span><span class="caption-text">Primer strukture stabla odlučivanja.</span></p>
+<p><span class="caption-number">Slika 21. </span><span class="caption-text">Primer strukture stabla odlučivanja.</span></p>
 </figcaption>
 </figure>
 <p>Svaki list stabla dodeljuje klasu koja je najzastupljenija među trening uzorcima koji su u njega dospeli, dok se novi uzorak, na osnovu vrednosti svojih karakteristika, vodi kroz grane stabla do lista koji predstavlja predikciju njegove klase.</p>
@@ -599,7 +599,7 @@ Stabla odlučivanja (engl. decision tree) predstavljaju jedan od najčešće kor
 <figure class="align-center" id="id2">
 <a class="reference internal image-reference" href="_images/Homogenost.png"><img alt="_images/Homogenost.png" src="_images/Homogenost.png" style="width: 400px;" /></a>
 <figcaption>
-<p><span class="caption-number">Slika 23. </span><span class="caption-text">Primer strukture stabla odlučivanja.</span></p>
+<p><span class="caption-number">Slika 22. </span><span class="caption-text">Primer strukture stabla odlučivanja.</span></p>
 </figcaption>
 </figure>
 </section>
@@ -771,7 +771,7 @@ Pomažu u rešavanju problema kroz strukturisan niz pitanja, čime se ubrzava di
 <p>Skup podataka obuhvata 1.000 instanci opisanih kroz 20 kategoričkih i numeričkih atributa. Svaki zapis predstavlja klijenta koji podnos zahtev za kredit u banci. Na osnovu datih karakteristika analizira se kreditna sposobnost klijenata, pa se vrši binarna klasifikacija klijenata, tj. procjenjuje se da li klijent pripada grupi niskog ili visokog kreditnog rizika.</p>
 <p>Skup svih 20 ulaznih promenljivih (atributa) su opisane u nastavku:</p>
 <div class="pst-scrollable-table-container"><table class="table table-center" id="id3">
-<caption><span class="caption-number">Tabela 16. </span><span class="caption-text">Opis ulaznih promenljivih</span></caption>
+<caption><span class="caption-number">Tabela 15. </span><span class="caption-text">Opis ulaznih promenljivih</span></caption>
 <thead>
 <tr class="row-odd"><th class="head"><p>#</p></th>
 <th class="head"><p>Originalni naziv</p></th>
@@ -1317,7 +1317,7 @@ memory usage: 164.1+ KB
 </div>
 <p>Za razvoj modela koristimo klasu <code class="docutils literal notranslate"><span class="pre">DecisionTreeClassifier</span></code> iz biblioteke <strong>scikit-learn</strong>. Ova implementacija je veoma fleksibilna i omogućava korišćenje teorijski opisane kriterijume za generisanje čvorova. Pored izbora kriterijuma deljenja, biblioteka nudi mogućnost podešavanja različitih parametara (hiperparametara) koji direktno utiču na strukturu stabla i njegovu sposobnost generalizacije.</p>
 <div class="pst-scrollable-table-container"><table class="table table-center" id="id4">
-<caption><span class="caption-number">Tabela 17. </span><span class="caption-text">Hiperparametri bibliteke scikit-learn</span></caption>
+<caption><span class="caption-number">Tabela 16. </span><span class="caption-text">Hiperparametri bibliteke scikit-learn</span></caption>
 <thead>
 <tr class="row-odd"><th class="head text-left"><p>Parametar</p></th>
 <th class="head text-left"><p>Opis</p></th>
